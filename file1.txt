@@ -1,1 +1,2 @@
 pint(lab ca exam);
+print(presidency);
