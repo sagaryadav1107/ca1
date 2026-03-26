@@ -1,2 +1,6 @@
 pint(lab ca exam);
+<<<<<<< HEAD
 print(presidency);
+=======
+print(ca la exam for git);
+>>>>>>> branch2
